@@ -1,12 +1,12 @@
 {
   "imperium_cal": {
     "publish": {
-      "pr_url": "https://github.com/Mudlet/mudlet-package-repository/pull/933",
+      "pr_url": "https://github.com/Mudlet/mudlet-package-repository/pull/991",
       "status": "published"
     },
-    "source_version": "1.8.31",
-    "variant_sha256": "c9877c61eaedd5dd32d25dd1722028f24aa30b417e41fc8f8fd5ce34ec9d7c33",
-    "variant_tag": "imperium_cal-v1.8.31"
+    "source_version": "1.8.32",
+    "variant_sha256": "9fa055ae02a5d8e1288226ecc68112764713cdb72a4bcc7daed2882b18f8e88f",
+    "variant_tag": "imperium_cal-v1.8.32"
   },
   "ishtar_cal": {
     "publish": {
