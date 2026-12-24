@@ -1,0 +1,1320 @@
+{
+  "source": "https://raw.githubusercontent.com/Mudlet/mudlet-package-repository/main/packages/mpkg.packages.json",
+  "packages": [
+    {
+      "author": "dead",
+      "filename": "AbandonedRealms -  Gui Add-on - Tick, affects and map.mpackage",
+      "mpackage": "AbandonedRealms -  Gui Add-on - Tick, affects and map"
+    },
+    {
+      "author": "PrincessSiren",
+      "filename": "AchaeaBeckon.mpackage",
+      "mpackage": "AchaeaBeckon"
+    },
+    {
+      "author": "Erikka, Demonnic",
+      "filename": "AchaeaChatTabs.mpackage",
+      "mpackage": "AchaeaChatTabs"
+    },
+    {
+      "author": "PrincessSiren",
+      "filename": "AchaeaHidden.mpackage",
+      "mpackage": "AchaeaHidden"
+    },
+    {
+      "author": "PrincessSiren",
+      "filename": "AchaeaRestock.mpackage",
+      "mpackage": "AchaeaRestock"
+    },
+    {
+      "author": "PrincessSiren",
+      "filename": "AchaeaTalismans.mpackage",
+      "mpackage": "AchaeaTalismans"
+    },
+    {
+      "author": "Caevora (caevorasmailbox@gmail.com)",
+      "filename": "Achaean System.mpackage",
+      "mpackage": "Achaean System"
+    },
+    {
+      "author": "Caevora",
+      "filename": "Achaean Time Tracker.mpackage",
+      "mpackage": "Achaean Time Tracker"
+    },
+    {
+      "author": "Bowser",
+      "filename": "Afflet.mpackage",
+      "mpackage": "Afflet"
+    },
+    {
+      "author": "Zivilyn Skol aka Dave on Ansalon.net",
+      "filename": "Ansalon_Mudlet_Mapper_1.0.4.mpackage",
+      "mpackage": "Ansalon_Mudlet_Mapper_1.0.4"
+    },
+    {
+      "author": "Nero",
+      "filename": "Apocalypse6GUI.mpackage",
+      "mpackage": "Apocalypse6GUI"
+    },
+    {
+      "author": "Nero",
+      "filename": "ApocalypseMudletGUI.mpackage",
+      "mpackage": "ApocalypseMudletGUI"
+    },
+    {
+      "author": "tjurczyk, Delwing",
+      "filename": "ArkadiaInstaller.mpackage",
+      "mpackage": "ArkadiaInstaller"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "AutoWalkVisualizer.mpackage",
+      "mpackage": "AutoWalkVisualizer"
+    },
+    {
+      "author": "Niliz Ambrai",
+      "filename": "BatMap.mpackage",
+      "mpackage": "BatMap"
+    },
+    {
+      "author": "Niliz Ambrai",
+      "filename": "BatSpells.mpackage",
+      "mpackage": "BatSpells"
+    },
+    {
+      "author": "Larval",
+      "filename": "BestiaryV2.mpackage",
+      "mpackage": "Bestiary"
+    },
+    {
+      "author": "fried",
+      "filename": "CK.mpackage",
+      "mpackage": "CK"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Caffeine.mpackage",
+      "mpackage": "Caffeine"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Carto.mpackage",
+      "mpackage": "Carto"
+    },
+    {
+      "author": "bscross32",
+      "filename": "ChannelHistory.mpackage",
+      "mpackage": "ChannelHistory"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Chatter.mpackage",
+      "mpackage": "Chatter"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Clicker.mpackage",
+      "mpackage": "Clicker"
+    },
+    {
+      "author": "Bowser",
+      "filename": "Clicklet.mpackage",
+      "mpackage": "Clicklet"
+    },
+    {
+      "author": "Andruid",
+      "filename": "Color copy with mouse for AE Reboot.mpackage",
+      "mpackage": "Color copy with mouse for AE Reboot"
+    },
+    {
+      "author": "Titonus",
+      "filename": "Conjuration.mpackage",
+      "mpackage": "Conjuration"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Copier.mpackage",
+      "mpackage": "Copier"
+    },
+    {
+      "author": "Narwhal",
+      "filename": "Crisol.mpackage",
+      "mpackage": "Crisol"
+    },
+    {
+      "author": "Multiple DSL Contributors, Packaged by Zooka",
+      "filename": "DSL PNP 4.mpackage",
+      "mpackage": "DSL PNP 4"
+    },
+    {
+      "author": "Mudzereli",
+      "filename": "DarkMistsCompanion.mpackage",
+      "mpackage": "DarkMistsCompanion"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "EMCOChat.mpackage",
+      "mpackage": "EMCOChat"
+    },
+    {
+      "author": "Bellimora",
+      "filename": "Edge of Midnight.mpackage",
+      "mpackage": "Edge of Midnight"
+    },
+    {
+      "author": "Ping",
+      "filename": "Emojis.mpackage",
+      "mpackage": "Emojis"
+    },
+    {
+      "author": "Daikojun",
+      "filename": "ErionMud-UI.mpackage",
+      "mpackage": "ErionMud-UI"
+    },
+    {
+      "author": "Caelinus",
+      "filename": "ErionUI 1.0.mpackage",
+      "mpackage": "ErionUI 1.0"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Explorer.mpackage",
+      "mpackage": "Explorer"
+    },
+    {
+      "author": "Sampa",
+      "filename": "FaeCalc v1.00.mpackage",
+      "mpackage": "FaeCalc v1.00"
+    },
+    {
+      "author": "Akaya, mods by Zooka",
+      "filename": "GUIFlex.mpackage",
+      "mpackage": "GUIFlex"
+    },
+    {
+      "author": "Ping",
+      "filename": "Haven Colour Copy.mpackage",
+      "mpackage": "Haven Colour Copy"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "HelpBrowsinator.mpackage",
+      "mpackage": "HelpBrowsinator"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Highlighter.mpackage",
+      "mpackage": "Highlighter"
+    },
+    {
+      "author": "Icesus MUD community",
+      "filename": "Icesus.mpackage",
+      "mpackage": "Icesus"
+    },
+    {
+      "author": "Ishar MUD",
+      "filename": "Ishar.mpackage",
+      "mpackage": "Ishar"
+    },
+    {
+      "author": "Elanthia Online",
+      "filename": "LichConnect.mpackage",
+      "mpackage": "LichConnect"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "LusterniaChatTabs.mpackage",
+      "mpackage": "LusterniaChatTabs"
+    },
+    {
+      "author": "Tamarindo",
+      "filename": "MCVP.mpackage",
+      "mpackage": "MCVP"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "MDK.mpackage",
+      "mpackage": "MDK"
+    },
+    {
+      "author": "Kymbahl",
+      "filename": "MMChat.mpackage",
+      "mpackage": "MMChat"
+    },
+    {
+      "author": "11BelowStudio",
+      "filename": "MUDKIP_Mud2.mpackage",
+      "mpackage": "MUDKIP_Mud2"
+    },
+    {
+      "author": "Gorgar @ Icesus",
+      "filename": "MapRebalance.mpackage",
+      "mpackage": "MapRebalance"
+    },
+    {
+      "author": "Kymbahl",
+      "filename": "MedDummyMeter.mpackage",
+      "mpackage": "MedDummyMeter"
+    },
+    {
+      "author": "Kymbahl",
+      "filename": "MedFaeOrbs.mpackage",
+      "mpackage": "MedFaeOrbs"
+    },
+    {
+      "author": "Kymbahl",
+      "filename": "MedTrade.mpackage",
+      "mpackage": "MedTrade"
+    },
+    {
+      "author": "Kymbahl, Kronos",
+      "filename": "MedUI.mpackage",
+      "mpackage": "MedUI"
+    },
+    {
+      "author": "Valorie, updated by Elene",
+      "filename": "Mejevsavelnel Database (Aetolia).mpackage",
+      "mpackage": "Mejevsavelnel Database (Aetolia)"
+    },
+    {
+      "author": "Excelsior",
+      "filename": "MoralDecay-GUI.mpackage",
+      "mpackage": "MoralDecay-GUI"
+    },
+    {
+      "author": "MorgenGrauen",
+      "filename": "MorgenGrauen.mpackage",
+      "mpackage": "MorgenGrauen"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "Muddler.mpackage",
+      "mpackage": "Muddler"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Muddy.mpackage",
+      "mpackage": "Muddy"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "MudletBusted.mpackage",
+      "mpackage": "MudletBusted"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "MudletWTTR.mpackage",
+      "mpackage": "MudletWTTR"
+    },
+    {
+      "author": "Sampa",
+      "filename": "MultiBot Core v1.02.mpackage",
+      "mpackage": "MultiBot Core v1.02"
+    },
+    {
+      "author": "Sampa",
+      "filename": "MultiBot Core v1.11.mpackage",
+      "mpackage": "MultiBot Core v1.11"
+    },
+    {
+      "author": "Khazdul",
+      "filename": "MumeSpellTimers.mpackage",
+      "mpackage": "MumeSpellTimers"
+    },
+    {
+      "author": "tmtocloud",
+      "filename": "Muxlet.mpackage",
+      "mpackage": "Muxlet"
+    },
+    {
+      "author": "Cherry",
+      "filename": "Myhaven browser.mpackage",
+      "mpackage": "Myhaven browser"
+    },
+    {
+      "author": "Oneymus",
+      "filename": "NumPad.mpackage",
+      "mpackage": "NumPad"
+    },
+    {
+      "author": "Bowser",
+      "filename": "Orblet.mpackage",
+      "mpackage": "Orblet"
+    },
+    {
+      "author": "Stack",
+      "filename": "PRS.mpackage",
+      "mpackage": "PRS"
+    },
+    {
+      "author": "T'seeth @ ATS TrekMUSH",
+      "filename": "PasteAsMUSH.mpackage",
+      "mpackage": "PasteAsMUSH"
+    },
+    {
+      "author": "Narwhal",
+      "filename": "PetriaMapper.mpackage",
+      "mpackage": "PetriaMapper"
+    },
+    {
+      "author": "Kymbahl",
+      "filename": "ProfileWindow.mpackage",
+      "mpackage": "ProfileWindow"
+    },
+    {
+      "author": "demonnic",
+      "filename": "ProgressDisplayinator.mpackage",
+      "mpackage": "ProgressDisplayinator"
+    },
+    {
+      "author": "bscross32",
+      "filename": "QuickOutput.mpackage",
+      "mpackage": "QuickOutput"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "REPLet.mpackage",
+      "mpackage": "REPLet"
+    },
+    {
+      "author": "Adventurer1111 and Telepati's Mapping",
+      "filename": "ROTD_GUI.mpackage",
+      "mpackage": "ROTD_GUI"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "Recoginator.mpackage",
+      "mpackage": "Recoginator"
+    },
+    {
+      "author": "gesslar",
+      "filename": "Repeater.mpackage",
+      "mpackage": "Repeater"
+    },
+    {
+      "author": "retromud contributors",
+      "filename": "RetroBootstrap.mpackage",
+      "mpackage": "RetroBootstrap"
+    },
+    {
+      "author": "Odo",
+      "filename": "RoMMapper.mpackage",
+      "mpackage": "RoMMapper"
+    },
+    {
+      "author": "Tamarindo",
+      "filename": "STT.mpackage",
+      "mpackage": "STT"
+    },
+    {
+      "author": "keneanung",
+      "filename": "Sampler.mpackage",
+      "mpackage": "Sampler"
+    },
+    {
+      "author": "Xavious",
+      "filename": "ShipDB.mpackage",
+      "mpackage": "ShipDB"
+    },
+    {
+      "author": "Khazdul",
+      "filename": "SpeedWalk.mpackage",
+      "mpackage": "SpeedWalk"
+    },
+    {
+      "author": "Daikojun",
+      "filename": "Standard-Keypad-Keymap.mpackage",
+      "mpackage": "Standard-Keypad-Keymap"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "Stressinator.mpackage",
+      "mpackage": "Stressinator"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "SunderBashpathinator.mpackage",
+      "mpackage": "SunderBashpathinator"
+    },
+    {
+      "author": "Norrix/Zev/Jacob Webb",
+      "filename": "Sunder_Dashboard.mpackage",
+      "mpackage": "Sunder_Dashboard"
+    },
+    {
+      "author": "Mudlet",
+      "filename": "SvgLabelsDemo.mpackage",
+      "mpackage": "SvgLabelsDemo"
+    },
+    {
+      "author": "takilara",
+      "filename": "TelegramConnector.mpackage",
+      "mpackage": "TelegramConnector"
+    },
+    {
+      "author": "gesslar",
+      "filename": "ThreshBuff.mpackage",
+      "mpackage": "ThreshBuff"
+    },
+    {
+      "author": "gesslar",
+      "filename": "ThreshColourPercent.mpackage",
+      "mpackage": "ThreshColourPercent"
+    },
+    {
+      "author": "gesslar",
+      "filename": "ThresholdUI.mpackage",
+      "mpackage": "ThresholdUI"
+    },
+    {
+      "author": "Darmir",
+      "filename": "achaea-butterfly-counter.mpackage",
+      "mpackage": "achaea-butterfly-counter"
+    },
+    {
+      "author": "Wyd",
+      "filename": "achaea-crit-counter.mpackage",
+      "mpackage": "achaea-crit-counter"
+    },
+    {
+      "author": "naftali",
+      "filename": "achaea-experience-script.mpackage",
+      "mpackage": "achaea-experience-script"
+    },
+    {
+      "author": "Vadi",
+      "filename": "achaea-fancy-gui.mpackage",
+      "mpackage": "achaea-fancy-gui"
+    },
+    {
+      "author": "Xith",
+      "filename": "achaea-gag-smileys-from-weed.mpackage",
+      "mpackage": "achaea-gag-smileys-from-weed"
+    },
+    {
+      "author": "mortagona",
+      "filename": "achaea-inventory-organizer.mpackage",
+      "mpackage": "achaea-inventory-organizer"
+    },
+    {
+      "author": "Wyd",
+      "filename": "achaea-iron-realms-map-downloader.mpackage",
+      "mpackage": "achaea-iron-realms-map-downloader"
+    },
+    {
+      "author": "Ramiel",
+      "filename": "achaea-mapper-capture-window.mpackage",
+      "mpackage": "achaea-mapper-capture-window"
+    },
+    {
+      "author": "Wyd",
+      "filename": "achaea-offer-all-script.mpackage",
+      "mpackage": "achaea-offer-all-script"
+    },
+    {
+      "author": "Ricktava",
+      "filename": "achaea-rat-counter.mpackage",
+      "mpackage": "achaea-rat-counter"
+    },
+    {
+      "author": "vakuran",
+      "filename": "achaea-room-tracking.mpackage",
+      "mpackage": "achaea-room-tracking"
+    },
+    {
+      "author": "Xith",
+      "filename": "achaea-roulette-counter.mpackage",
+      "mpackage": "achaea-roulette-counter"
+    },
+    {
+      "author": "eewallace",
+      "filename": "achaea-shard-counter.mpackage",
+      "mpackage": "achaea-shard-counter"
+    },
+    {
+      "author": "Manni",
+      "filename": "achaea-subdivisions-data-collecter.mpackage",
+      "mpackage": "achaea-subdivisions-data-collecter"
+    },
+    {
+      "author": "Manni",
+      "filename": "achaea-svo-inkmiller.mpackage",
+      "mpackage": "achaea-svo-inkmiller"
+    },
+    {
+      "author": "charysis",
+      "filename": "achaea-svo-tarot-inscribing-script.mpackage",
+      "mpackage": "achaea-svo-tarot-inscribing-script"
+    },
+    {
+      "author": "Dracunos",
+      "filename": "achaea-travel-script.mpackage",
+      "mpackage": "achaea-travel-script"
+    },
+    {
+      "author": "Manni",
+      "filename": "achaea-vodun-fashion-counter.mpackage",
+      "mpackage": "achaea-vodun-fashion-counter"
+    },
+    {
+      "author": "Wennef",
+      "filename": "achaean-rewear-script.mpackage",
+      "mpackage": "achaean-rewear-script"
+    },
+    {
+      "author": "Alyven",
+      "filename": "adjustable-tabwindows.mpackage",
+      "mpackage": "adjustable-tabwindows"
+    },
+    {
+      "author": "Nikolais",
+      "filename": "agnosticDB.mpackage",
+      "mpackage": "agnosticDB"
+    },
+    {
+      "author": "Akaya",
+      "filename": "akayan-geyser-scripts.mpackage",
+      "mpackage": "akayan-geyser-scripts"
+    },
+    {
+      "author": "Akaya",
+      "filename": "akayan-gui-creator.mpackage",
+      "mpackage": "akayan-gui-creator"
+    },
+    {
+      "author": "Akaya",
+      "filename": "akayan-ui.mpackage",
+      "mpackage": "akayan-ui"
+    },
+    {
+      "author": "Jarrin",
+      "filename": "alchemy-transmuter-for-svo-achaea.mpackage",
+      "mpackage": "alchemy-transmuter-for-svo-achaea"
+    },
+    {
+      "author": "Mosr",
+      "filename": "alertness-parsing-gmcp.mpackage",
+      "mpackage": "alertness-parsing-gmcp"
+    },
+    {
+      "author": "Mosr",
+      "filename": "alertness-with-mudlet-mapper-and-gmcp.mpackage",
+      "mpackage": "alertness-with-mudlet-mapper-and-gmcp"
+    },
+    {
+      "author": "Starlord",
+      "filename": "aligned-copy.mpackage",
+      "mpackage": "aligned-copy"
+    },
+    {
+      "author": "tjurczyk, Delwing",
+      "filename": "arkadia.mpackage",
+      "mpackage": "arkadia"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "arkadia_mudlet_arksylab.mpackage",
+      "mpackage": "arkadia_mudlet_arksylab"
+    },
+    {
+      "author": "Greg",
+      "filename": "asciiexitcompass.mpackage",
+      "mpackage": "asciiexitcompass"
+    },
+    {
+      "author": "bscross32",
+      "filename": "auto_retype.mpackage",
+      "mpackage": "auto_retype"
+    },
+    {
+      "author": "Vadi",
+      "filename": "autowalker2.mpackage",
+      "mpackage": "autowalker2"
+    },
+    {
+      "author": "feenom",
+      "filename": "avatar-mud-package.mpackage",
+      "mpackage": "avatar-mud-package"
+    },
+    {
+      "author": "charysis",
+      "filename": "basic-archery-for-a-newb.mpackage",
+      "mpackage": "basic-archery-for-a-newb"
+    },
+    {
+      "author": "Blackharp",
+      "filename": "basic-gathering_refining_cooking-package-achaea.mpackage",
+      "mpackage": "basic-gathering/refining/cooking-package-achaea"
+    },
+    {
+      "author": "breakone9r",
+      "filename": "basic-materia-magica-ui-and-gmcp-mapper.mpackage",
+      "mpackage": "basic-materia-magica-ui-and-gmcp-mapper"
+    },
+    {
+      "author": "lex",
+      "filename": "bfind-scroll-buffer-find.mpackage",
+      "mpackage": "bfind-scroll-buffer-find"
+    },
+    {
+      "author": "Akaya",
+      "filename": "calendar-for-achaea.mpackage",
+      "mpackage": "calendar-for-achaea"
+    },
+    {
+      "author": "Belgarath",
+      "filename": "calendar-todo-list.mpackage",
+      "mpackage": "calendar-todo-list"
+    },
+    {
+      "author": "Akaya",
+      "filename": "car-animation.mpackage",
+      "mpackage": "car-animation"
+    },
+    {
+      "author": "MTSowbug",
+      "filename": "cleftofdimensions.mpackage",
+      "mpackage": "cleftofdimensions"
+    },
+    {
+      "author": "Vadi",
+      "filename": "clickable-urls.mpackage",
+      "mpackage": "clickable-urls"
+    },
+    {
+      "author": "Vadi",
+      "filename": "clientside-mxp-demo-scripts.mpackage",
+      "mpackage": "clientside-mxp-demo-scripts"
+    },
+    {
+      "author": "chris",
+      "filename": "cmud-map-importer.mpackage",
+      "mpackage": "cmud-map-importer"
+    },
+    {
+      "author": "Phoenix",
+      "filename": "coding-minipackage.mpackage",
+      "mpackage": "coding-minipackage"
+    },
+    {
+      "author": "cizra",
+      "filename": "cofudlet.mpackage",
+      "mpackage": "cofudlet"
+    },
+    {
+      "author": "Zooka",
+      "filename": "command-line-api.mpackage",
+      "mpackage": "command-line-api"
+    },
+    {
+      "author": "demonnic",
+      "filename": "convert-arbitrary-string-to-color-consistently.mpackage",
+      "mpackage": "convert-arbitrary-string-to-color-consistently"
+    },
+    {
+      "author": "Edru2",
+      "filename": "convertToUserWindow.mpackage",
+      "mpackage": "convertToUserWindow"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "copyToAda.mpackage",
+      "mpackage": "copyToAda"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "copyWithoutNewlines.mpackage",
+      "mpackage": "copyWithoutNewlines"
+    },
+    {
+      "author": "takilara",
+      "filename": "cpc.mpackage",
+      "mpackage": "Cross Profile Communication"
+    },
+    {
+      "author": "Zooka",
+      "filename": "cron-daemon.mpackage",
+      "mpackage": "cron-daemon"
+    },
+    {
+      "author": "Vadi",
+      "filename": "cssman.mpackage",
+      "mpackage": "cssman"
+    },
+    {
+      "author": "Symple",
+      "filename": "custom-mudlet-speedwalking-package.mpackage",
+      "mpackage": "custom-mudlet-speedwalking-package"
+    },
+    {
+      "author": "Eraene",
+      "filename": "dark-theme-for-mudlet.mpackage",
+      "mpackage": "dark-theme-for-mudlet"
+    },
+    {
+      "author": "Darmir",
+      "filename": "darmirs-speech-type-package.mpackage",
+      "mpackage": "darmirs-speech-type-package"
+    },
+    {
+      "author": "Pato",
+      "filename": "dartmudlet-1.11.1.zip",
+      "mpackage": "DartMUDlet"
+    },
+    {
+      "author": "山本雪乃",
+      "filename": "ddesc_window.mpackage",
+      "mpackage": "ddesc_window"
+    },
+    {
+      "author": "Rakon",
+      "filename": "define-english-word-plugin.mpackage",
+      "mpackage": "define-english-word-plugin"
+    },
+    {
+      "author": "Zooka",
+      "filename": "delay-scrolling.mpackage",
+      "mpackage": "delay-scrolling"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "deleteOldProfiles.mpackage",
+      "mpackage": "deleteOldProfiles"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "demonhighlighter.mpackage",
+      "mpackage": "demonhighlighter"
+    },
+    {
+      "author": "demonnic",
+      "filename": "demonnicAutoWalker.mpackage",
+      "mpackage": "demonnicAutoWalker"
+    },
+    {
+      "author": "Zooka",
+      "filename": "dice.mpackage",
+      "mpackage": "dice"
+    },
+    {
+      "author": "Yetzederixx",
+      "filename": "diku-prompt-handler.mpackage",
+      "mpackage": "diku-prompt-handler"
+    },
+    {
+      "author": "MikeGGH",
+      "filename": "discworldquowmaps.mpackage",
+      "mpackage": "discworldquowmaps"
+    },
+    {
+      "author": "keneanung",
+      "filename": "dpstest.mpackage",
+      "mpackage": "dpstest"
+    },
+    {
+      "author": "kaeus",
+      "filename": "earthshaker-aetolian-curing-system.mpackage",
+      "mpackage": "earthshaker-aetolian-curing-system"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "echo.mpackage",
+      "mpackage": "echo"
+    },
+    {
+      "author": "Mosr",
+      "filename": "elist-and-vlist-summary-for-achaea.mpackage",
+      "mpackage": "elist-and-vlist-summary-for-achaea"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "enable-accessibility.mpackage",
+      "mpackage": "enable-accessibility"
+    },
+    {
+      "author": "Heiko",
+      "filename": "enemy-highlighter.mpackage",
+      "mpackage": "enemy-highlighter"
+    },
+    {
+      "author": "Ersella of Serenity",
+      "filename": "exchange-walker-live-3.0.0-live.mpackage",
+      "mpackage": "exchange-walker-live"
+    },
+    {
+      "author": "tmtocloud",
+      "filename": "f2ce-tools.mpackage",
+      "mpackage": "f2ce-tools"
+    },
+    {
+      "author": "jieiku",
+      "filename": "favmenu.mpackage",
+      "mpackage": "favmenu"
+    },
+    {
+      "author": "Swift",
+      "filename": "fed2ui.mpackage",
+      "mpackage": "federation2-community-edition"
+    },
+    {
+      "author": "demonnic",
+      "filename": "figinator.mpackage",
+      "mpackage": "figinator"
+    },
+    {
+      "author": "Vadi",
+      "filename": "find-alias.mpackage",
+      "mpackage": "find-alias"
+    },
+    {
+      "author": "Vadi",
+      "filename": "find-rgb-color-of-mud-text.mpackage",
+      "mpackage": "find-rgb-color-of-mud-text"
+    },
+    {
+      "author": "Peregrine",
+      "filename": "fishing.mpackage",
+      "mpackage": "fishing"
+    },
+    {
+      "author": "Vadi",
+      "filename": "fix-backspaces-in-mud-output.mpackage",
+      "mpackage": "fix-backspaces-in-mud-output"
+    },
+    {
+      "author": "Vadi",
+      "filename": "fix-tabs.mpackage",
+      "mpackage": "fix-tabs"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "generic_mapper.mpackage",
+      "mpackage": "generic_mapper"
+    },
+    {
+      "author": "Vadi",
+      "filename": "get-wildcards-by-color.mpackage",
+      "mpackage": "get-wildcards-by-color"
+    },
+    {
+      "author": "demonnic",
+      "filename": "getvalueat.mpackage",
+      "mpackage": "getvalueat"
+    },
+    {
+      "author": "davidwiththenicehat",
+      "filename": "git-updater.mpackage",
+      "mpackage": "git-updater"
+    },
+    {
+      "author": "Phoenix",
+      "filename": "gmcp-item-tracker.mpackage",
+      "mpackage": "gmcp-item-tracker"
+    },
+    {
+      "author": "Demonnic",
+      "filename": "grep.mpackage",
+      "mpackage": "grep"
+    },
+    {
+      "author": "Greg",
+      "filename": "guages-a-collection-of-styled-progress-bars.mpackage",
+      "mpackage": "gauges-a-collection-of-styled-progress-bars"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "gui-drop.mpackage",
+      "mpackage": "gui-drop"
+    },
+    {
+      "author": "demonnic",
+      "filename": "i18n-support-for-mudlet-scripts.mpackage",
+      "mpackage": "i18n-support-for-mudlet-scripts"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "imperium_cal.mpackage",
+      "mpackage": "imperium_cal"
+    },
+    {
+      "author": "breakone9r",
+      "filename": "import-maps-generated-by-mapexplorer.mpackage",
+      "mpackage": "import-maps-generated-by-mapexplorer"
+    },
+    {
+      "author": "Akaya",
+      "filename": "info-here-table.mpackage",
+      "mpackage": "info-here-table"
+    },
+    {
+      "author": "ulysses",
+      "filename": "inventory-lister.mpackage",
+      "mpackage": "inventory-lister"
+    },
+    {
+      "author": "tsuujin",
+      "filename": "ire-ab-plus.mpackage",
+      "mpackage": "ire-ab-plus"
+    },
+    {
+      "author": "Wyd",
+      "filename": "ire-map-display.mpackage",
+      "mpackage": "ire-map-display"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "ishtar_cal.mpackage",
+      "mpackage": "ishtar_cal"
+    },
+    {
+      "author": "Yetzederixx",
+      "filename": "keypad-keybindings.mpackage",
+      "mpackage": "keypad-keybindings"
+    },
+    {
+      "author": "Oshumed",
+      "filename": "logonall_v5.8.2_ClessidraMUD.mpackage",
+      "mpackage": "logonall_v5.8.2_ClessidrMUD"
+    },
+    {
+      "author": "demonnic",
+      "filename": "luaunit-for-mudlet.mpackage",
+      "mpackage": "luaunit-for-mudlet"
+    },
+    {
+      "author": "demonnic",
+      "filename": "lusternia-auto-learner.mpackage",
+      "mpackage": "usternia-auto-learner"
+    },
+    {
+      "author": "Vadi",
+      "filename": "lusternia-fancy-gui.mpackage",
+      "mpackage": "lusternia-fancy-gui"
+    },
+    {
+      "author": "lex",
+      "filename": "mag-mudlet-aardwolf-gui.mpackage",
+      "mpackage": "mag-mudlet-aardwolf-gui"
+    },
+    {
+      "author": "jieiku",
+      "filename": "mapaddons-safe-delete.mpackage",
+      "mpackage": "mapaddons-safe-delete"
+    },
+    {
+      "author": "Zooka",
+      "filename": "master-spam.mpackage",
+      "mpackage": "master-spam"
+    },
+    {
+      "author": "LisaZeKilla",
+      "filename": "materia-magica-gui.mpackage",
+      "mpackage": "materia-magica-gui"
+    },
+    {
+      "author": "ealanta",
+      "filename": "merentha-paths.mpackage",
+      "mpackage": "merentha-paths"
+    },
+    {
+      "author": "ealanta",
+      "filename": "merentha-songs.mpackage",
+      "mpackage": "merentha-songs"
+    },
+    {
+      "author": "ealanta",
+      "filename": "merentha-ui.mpackage",
+      "mpackage": "merentha-ui"
+    },
+    {
+      "author": "Caelic",
+      "filename": "monk-combo-script-achaea.mpackage",
+      "mpackage": "monk-combo-script-achaea"
+    },
+    {
+      "author": "Acallia",
+      "filename": "monk-custom-tekura-combos-achaea.mpackage",
+      "mpackage": "monk-custom-tekura-combos-achaea"
+    },
+    {
+      "author": "Vadi",
+      "filename": "moving-label-demo.mpackage",
+      "mpackage": "moving-label-demo"
+    },
+    {
+      "author": "Dakota",
+      "filename": "mp3-player-playlist-manager.mpackage",
+      "mpackage": "mp3-player-playlist-manager"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "mpkg.mpackage",
+      "mpackage": "mpkg"
+    },
+    {
+      "author": "Mudlet Makers",
+      "filename": "mudlet-base-ui.mpackage",
+      "mpackage": "mudlet-base-ui"
+    },
+    {
+      "author": "Denarii",
+      "filename": "multilingual-keyboad-movement-script.mpackage",
+      "mpackage": "multilingual-keyboad-movement-script"
+    },
+    {
+      "author": "Armagedoom",
+      "filename": "mush_to_mudlet.mpackage",
+      "mpackage": "mush_to_mudlet"
+    },
+    {
+      "author": "Vadi",
+      "filename": "name-highlighter-v3.mpackage",
+      "mpackage": "name-highlighter-v3"
+    },
+    {
+      "author": "Vadi",
+      "filename": "named-patterns-demo.mpackage",
+      "mpackage": "named-patterns-demo"
+    },
+    {
+      "author": "Lightbender",
+      "filename": "nannymud-starter-module.mpackage",
+      "mpackage": "nannymud-starter-module"
+    },
+    {
+      "author": "fordpinto",
+      "filename": "oo-wrapper-for-mudlet-trigger-objects.mpackage",
+      "mpackage": "oo-wrapper-for-mudlet-trigger-objects"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "pasek_kalendarz_arkadia.mpackage",
+      "mpackage": "pasek_kalendarz_arkadia"
+    },
+    {
+      "author": "Avikare",
+      "filename": "performance-package.mpackage",
+      "mpackage": "performance-package"
+    },
+    {
+      "author": "Verose",
+      "filename": "plant-harvester-achaea.mpackage",
+      "mpackage": "plant-harvester-achaea"
+    },
+    {
+      "author": "Oneymus",
+      "filename": "qemistry-queue-manager.mpackage",
+      "mpackage": "qemistry-queue-manager"
+    },
+    {
+      "author": "Kitaya",
+      "filename": "quickly-download-packages.mpackage",
+      "mpackage": "quickly-download-packages"
+    },
+    {
+      "author": "skace",
+      "filename": "realms-of-despair-ui.mpackage",
+      "mpackage": "realms-of-despair-ui"
+    },
+    {
+      "author": "Vadi",
+      "filename": "repeat-alias.mpackage",
+      "mpackage": "repeat-alias"
+    },
+    {
+      "author": "retromud contributors",
+      "filename": "retromud-gui.mpackage",
+      "mpackage": "retromud-gui"
+    },
+    {
+      "author": "retromud contributors",
+      "filename": "retromud-mapper.mpackage",
+      "mpackage": "retromud-mapper"
+    },
+    {
+      "author": "retromud contributors",
+      "filename": "retromud-qol.mpackage",
+      "mpackage": "retromud-qol"
+    },
+    {
+      "author": "Vadi",
+      "filename": "roleplaything.mpackage",
+      "mpackage": "roleplaything"
+    },
+    {
+      "author": "Nichademus",
+      "filename": "rop-mudlet-v.1.6.0.mpackage",
+      "mpackage": "rop-mudlet-candidate"
+    },
+    {
+      "author": "Mudlet Default Package",
+      "filename": "run-lua-code.mpackage",
+      "mpackage": "run-lua-code"
+    },
+    {
+      "author": "kaeus",
+      "filename": "screendump-function.mpackage",
+      "mpackage": "screendump-function"
+    },
+    {
+      "author": "Thandril",
+      "filename": "shattered-isles-mapper.mpackage",
+      "mpackage": "shattered-isles-mapper"
+    },
+    {
+      "author": "Xanthia",
+      "filename": "shaxamm.mpackage",
+      "mpackage": "shaxamm"
+    },
+    {
+      "author": "3Klient contributors",
+      "filename": "siibot3k.mpackage",
+      "mpackage": "siibot3k"
+    },
+    {
+      "author": "evenel",
+      "filename": "silmaril.mpackage",
+      "mpackage": "silmaril"
+    },
+    {
+      "author": "hempa",
+      "filename": "simple-arithmetic-function.mpackage",
+      "mpackage": "simple-arithmetic-function"
+    },
+    {
+      "author": "Wyd",
+      "filename": "simple-logger.mpackage",
+      "mpackage": "simple-logger"
+    },
+    {
+      "author": "Zooka",
+      "filename": "simple-mapper.mpackage",
+      "mpackage": "simple-mapper"
+    },
+    {
+      "author": "Constin",
+      "filename": "simple-script-for-slothmud-ships.mpackage",
+      "mpackage": "simple-script-for-slothmud-ships"
+    },
+    {
+      "author": "hogarius",
+      "filename": "simutronics-login-for-mudlet-3_0_0-delta.mpackage",
+      "mpackage": "simutronics-login-for-mudlet-3.0.0-delta"
+    },
+    {
+      "author": "demonnic",
+      "filename": "some-gmcp-events-for-ire-muds.mpackage",
+      "mpackage": "some-gmcp-events-for-ire-muds"
+    },
+    {
+      "author": "demonnic (mods by Zooka)",
+      "filename": "speedWalkRecorder.mpackage",
+      "mpackage": "speedWalkRecorder"
+    },
+    {
+      "author": "demonnic",
+      "filename": "stopinator.mpackage",
+      "mpackage": "stopinator"
+    },
+    {
+      "author": "Omit",
+      "filename": "tab-chat-and-bars-for-t2t.mpackage",
+      "mpackage": "tab-chat-bars-for-t2t"
+    },
+    {
+      "author": "Thylacine",
+      "filename": "tabbed-chat-script.mpackage",
+      "mpackage": "tabbed-chat-script"
+    },
+    {
+      "author": "demonnic",
+      "filename": "table-save-load-helper.mpackage",
+      "mpackage": "table-save-load-helper"
+    },
+    {
+      "author": "jippenfaddoul",
+      "filename": "tapestries-wixxx-sorter.mpackage",
+      "mpackage": "tapestries-wixxx-sorter"
+    },
+    {
+      "author": "Akaya",
+      "filename": "text-map-tile-map.mpackage",
+      "mpackage": "text-map-tile-map"
+    },
+    {
+      "author": "Omit",
+      "filename": "the-two-towers-exits-window.mpackage",
+      "mpackage": "the-two-towers-exits-window"
+    },
+    {
+      "author": "naftali",
+      "filename": "timing-framework.mpackage",
+      "mpackage": "timing-framework"
+    },
+    {
+      "author": "ella",
+      "filename": "tls-mud-chat.mpackage",
+      "mpackage": "tls-mud-chat"
+    },
+    {
+      "author": "syrik",
+      "filename": "tracking-script.mpackage",
+      "mpackage": "tracking-script"
+    },
+    {
+      "author": "Vhalkier",
+      "filename": "transmutation-calculator.mpackage",
+      "mpackage": "transmutation-calculator"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "treningi.mpackage",
+      "mpackage": "treningi"
+    },
+    {
+      "author": "Isithunzi000",
+      "filename": "truwer.mpackage",
+      "mpackage": "truwer"
+    },
+    {
+      "author": "xanthia",
+      "filename": "tts-for-cities-of-mdhoria.zip",
+      "mpackage": "tts-for-cities-of-mdhoria"
+    },
+    {
+      "author": "atari2600tim",
+      "filename": "tts-text-to-speech-demo-by-tim.mpackage",
+      "mpackage": "tts-text-to-speech-demo-by-tim"
+    },
+    {
+      "author": "Vadi",
+      "filename": "updated-screendump.mpackage",
+      "mpackage": "updated-screendump"
+    },
+    {
+      "author": "ceff",
+      "filename": "venom-milker.mpackage",
+      "mpackage": "venom-milker"
+    },
+    {
+      "author": "zhenzh",
+      "filename": "wait-and-wait-line.mpackage",
+      "mpackage": "wait-and-wait-line"
+    },
+    {
+      "author": "Smurf",
+      "filename": "wayfinder-an-alternate-route-finder-package.mpackage",
+      "mpackage": "wayfinder-an-alternate-route-finder-package"
+    },
+    {
+      "author": "Loem",
+      "filename": "wisr-reporter.mpackage",
+      "mpackage": "wisr-reporter"
+    },
+    {
+      "author": "xanthia",
+      "filename": "xamm-for-coffeemud.mpackage",
+      "mpackage": "xamm-for-coffeemud"
+    }
+  ]
+}
