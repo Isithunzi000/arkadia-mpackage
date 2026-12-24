@@ -250,8 +250,9 @@ def run(sources_path, state_path, ops, only_package=None):
 # -------------------------------------------------------------- produkcyjne IO
 
 class RealOps:
-    """Warstwa IO na urllib: publiczne odczyty zrodel, GITHUB_TOKEN dla tego
-    repo, OIDC runnera dla publikacji."""
+    """Warstwa IO na urllib: GITHUB_TOKEN dla odczytow API GitHub (limit zapytań)
+    i operacji na tym repo, OIDC runnera dla publikacji. Pobieranie assetu przez
+    browser_download_url zostaje bez tokenu (bezpieczne przy przekierowaniu)."""
 
     def __init__(self, github_token):
         self.github_token = github_token
@@ -275,7 +276,7 @@ class RealOps:
             return exc.code, exc.read()
 
     def get_latest_release(self, repo):
-        return json.loads(self._get(f"{GITHUB_API}/repos/{repo}/releases/latest"))
+        return json.loads(self._get(f"{GITHUB_API}/repos/{repo}/releases/latest", token=self.github_token))
 
     def download(self, url):
         return self._get(url)

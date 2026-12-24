@@ -19,6 +19,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import zipfile
 from pathlib import Path
 
@@ -501,6 +502,44 @@ class T6SecurityScan(unittest.TestCase):
             if hits:
                 offenders.append((str(path.relative_to(REPO_ROOT)), hits))
         self.assertEqual(offenders, [])
+
+
+class _FakeHttpResponse:
+    def __init__(self, payload):
+        self._payload = payload
+    def __enter__(self):
+        return self
+    def __exit__(self, exc_type, exc, tb):
+        return False
+    def read(self):
+        return self._payload
+
+
+class T5RealOpsAuth(unittest.TestCase):
+    def test_get_latest_release_sends_github_token(self):
+        body = json.dumps({"tag_name": "v1.0.3"}).encode("utf-8")
+        captured = []
+        def fake_urlopen(req):
+            captured.append(req)
+            return _FakeHttpResponse(body)
+        ops = sync.RealOps("ghs_unit_test_token")
+        with mock.patch.object(sync.urllib.request, "urlopen", side_effect=fake_urlopen):
+            got = ops.get_latest_release("Isithunzi000/arkadia-mudlet-arksylab")
+        self.assertEqual(got, {"tag_name": "v1.0.3"})
+        self.assertEqual(len(captured), 1)
+        self.assertEqual(captured[0].get_header("Authorization"), "Bearer ghs_unit_test_token")
+
+    def test_download_public_asset_omits_authorization(self):
+        captured = []
+        def fake_urlopen(req):
+            captured.append(req)
+            return _FakeHttpResponse(b"asset-bytes")
+        ops = sync.RealOps("ghs_unit_test_token")
+        with mock.patch.object(sync.urllib.request, "urlopen", side_effect=fake_urlopen):
+            got = ops.download("https://github.com/Isithunzi000/x/releases/download/v1/x.mpackage")
+        self.assertEqual(got, b"asset-bytes")
+        self.assertEqual(len(captured), 1)
+        self.assertIsNone(captured[0].get_header("Authorization"))
 
 
 if __name__ == "__main__":
