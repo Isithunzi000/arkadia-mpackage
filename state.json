@@ -1,12 +1,12 @@
 {
   "arkadia_mudlet_arksylab": {
     "publish": {
-      "pr_url": "https://github.com/Mudlet/mudlet-package-repository/pull/1019",
+      "pr_url": "https://github.com/Mudlet/mudlet-package-repository/pull/1020",
       "status": "published"
     },
-    "source_version": "1.0.5",
-    "variant_sha256": "078e5e0d369c9ad9e9fc45e9f0274b8f08be04c0d8efb861d7d8dbceaea56869",
-    "variant_tag": "arkadia_mudlet_arksylab-v1.0.5"
+    "source_version": "1.0.6",
+    "variant_sha256": "6e8865e5748ff8c57fcbb3fc900eaf84604b48b80ae901e6d495c2db382d330d",
+    "variant_tag": "arkadia_mudlet_arksylab-v1.0.6"
   },
   "imperium_cal": {
     "publish": {
