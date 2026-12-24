@@ -90,6 +90,16 @@ PACKAGES = [
         "fixture_asset": "arkadia_mudlet_arkszept.mpackage",
         "fixture_release": "release_arkszept.json",
     },
+    {
+        "mpackage": "arkadia_mudlet_arksylab",
+        "source_repo": "Isithunzi000/arkadia-mudlet-arksylab",
+        "asset": "arkadia_mudlet_arksylab.mpackage",
+        "created": "2026-12-24T06:50:15+00:00",
+        "version": "1.0.2",
+        "xml": "arkadia_mudlet_arksylab.xml",
+        "fixture_asset": "arkadia_mudlet_arksylab.mpackage",
+        "fixture_release": "release_arksylab.json",
+    },
 ]
 
 PUBLISH_OK = {
@@ -205,7 +215,7 @@ class T1Sources(SyncTestBase):
         self.assertEqual(
             [s.mpackage for s in sources],
             ["ishtar_cal", "imperium_cal", "pasek_kalendarz_arkadia", "truwer",
-             "treningi", "arkadia_mudlet_arkszept"],
+             "treningi", "arkadia_mudlet_arkszept", "arkadia_mudlet_arksylab"],
         )
         for s in sources:
             self.assertTrue(s.source_repo.startswith("Isithunzi000/"))
